@@ -1,0 +1,8 @@
+SITE ROMÂNTICO — INSTRUÇÕES DE PUBLICAÇÃO
+
+1. O arquivo principal é index.html.
+2. Envie index.html para a pasta pública da sua hospedagem (geralmente public_html, www ou a pasta indicada pelo provedor).
+3. Configure o domínio no painel da hospedagem e aponte os DNS conforme as instruções do provedor (nameservers ou registros A/CNAME).
+4. Ative o certificado SSL e acesse https://seu-dominio.com.
+
+O site está em um único arquivo HTML e já inclui as fotografias e a música. Não precisa instalar dependências.
